@@ -1,4 +1,4 @@
-@tailwind base;
+﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -32,4 +32,28 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
   pointer-events: none;
   mix-blend-mode: multiply;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(212,168,83,0.18), transparent 60%),
+    radial-gradient(ellipse 50% 60% at 80% 10%, rgba(47,107,82,0.12), transparent 55%),
+    linear-gradient(180deg, #faf7f2 0%, #f3ede2 100%);
+}
+
+.section-fade {
+  background: linear-gradient(180deg, #f0e9dd 0%, #faf7f2 100%);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-forest px-8 py-3.5 text-sm font-semibold text-cream shadow-soft transition duration-300 hover:-translate-y-0.5 hover:bg-moss;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest/25 px-8 py-3.5 text-sm font-semibold text-forest transition duration-300 hover:border-forest/50 hover:bg-forest/5;
+}
+.eyebrow {
+  @apply text-sm font-semibold uppercase tracking-[0.22em] text-moss;
+}
+.card {
+  @apply rounded-3xl bg-white shadow-soft ring-1 ring-forest/5;
 }
