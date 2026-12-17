@@ -3,28 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --bg: #faf7f2;
-  --fg: #1c2a24;
+  --bg: #fbf9f5;
+  --fg: #1e2b24;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--bg);
-  color: var(--fg);
-}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--fg); }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+  .text-balance { text-wrap: balance; }
 }
 
-.grain {
-  position: relative;
-}
+.grain { position: relative; }
 .grain::before {
   content: "";
   position: absolute;
@@ -34,26 +24,21 @@ body {
   mix-blend-mode: multiply;
 }
 
-.hero-glow {
+.hero-surface {
   background:
-    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(212,168,83,0.18), transparent 60%),
-    radial-gradient(ellipse 50% 60% at 80% 10%, rgba(47,107,82,0.12), transparent 55%),
-    linear-gradient(180deg, #faf7f2 0%, #f3ede2 100%);
-}
-
-.section-fade {
-  background: linear-gradient(180deg, #f0e9dd 0%, #faf7f2 100%);
+    radial-gradient(ellipse 55% 60% at 78% 30%, rgba(216,155,43,0.13), transparent 60%),
+    linear-gradient(180deg, #fbf9f5 0%, #f4efe7 100%);
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center rounded-full bg-forest px-8 py-3.5 text-sm font-semibold text-cream shadow-soft transition duration-300 hover:-translate-y-0.5 hover:bg-moss;
+  @apply inline-flex items-center justify-center rounded-full bg-forest px-7 py-3.5 text-sm font-semibold text-cream transition duration-200 hover:-translate-y-[1px] hover:bg-moss active:translate-y-0;
 }
-.btn-outline {
-  @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest/25 px-8 py-3.5 text-sm font-semibold text-forest transition duration-300 hover:border-forest/50 hover:bg-forest/5;
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest/20 px-7 py-3.5 text-sm font-semibold text-forest transition duration-200 hover:border-forest/45 hover:bg-forest/[0.04];
 }
-.eyebrow {
-  @apply text-sm font-semibold uppercase tracking-[0.22em] text-moss;
+.label {
+  @apply block text-sm font-medium text-ink/80;
 }
-.card {
-  @apply rounded-3xl bg-white shadow-soft ring-1 ring-forest/5;
+.field {
+  @apply mt-2 w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-sm text-ink outline-none transition placeholder:text-ink/35 focus:border-forest/40 focus:ring-4 focus:ring-forest/5;
 }
