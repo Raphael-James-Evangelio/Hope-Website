@@ -1,5 +1,5 @@
 ﻿import type { Metadata } from "next";
-import { DM_Sans, Outfit } from "next/font/google";
+import { DM_Sans, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 
 const body = DM_Sans({
@@ -8,7 +8,7 @@ const body = DM_Sans({
   display: "swap",
 });
 
-const heading = Outfit({
+const heading = Source_Serif_4({
   subsets: ["latin"],
   variable: "--font-serif",
   display: "swap",

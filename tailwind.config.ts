@@ -8,20 +8,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        forest: "#1f4d3a",
+        forest: "#173f30",
         moss: "#2f6b52",
-        gold: "#c79a45",
-        cream: "#fbf9f5",
-        sand: "#f3efe8",
-        ink: "#1e2b24",
-        line: "#d9e2da",
+        gold: "#a9823d",
+        cream: "#f7f4ec",
+        paper: "#fffdf8",
+        ink: "#1b2721",
+        muted: "#5f6d64",
+        line: "#d9ded5",
       },
       fontFamily: {
-        serif: ["var(--font-serif)", "system-ui", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        soft: "0 8px 30px rgba(30, 43, 36, 0.06)",
+        soft: "0 18px 50px rgba(23, 63, 48, 0.09)",
+      },
+      transitionTimingFunction: {
+        "out-quint": "cubic-bezier(0.23, 1, 0.32, 1)",
       },
     },
   },
